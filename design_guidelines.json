@@ -1,0 +1,123 @@
+{
+  "project_name": "Faraz Alam Saifi - Portfolio",
+  "theme": "LIGHT",
+  "archetype": "Archetype 4: Swiss & High-Contrast (Editorial Variant)",
+  "vibe": "Professional, minimal, aesthetic, elegant, confident.",
+  "anti_patterns": [
+    "NO neon colors",
+    "NO code/terminal/developer themes",
+    "NO monospace-heavy treatments",
+    "NO generic 'hero right image, text left' patterns",
+    "NO Inter, Roboto, or Syne fonts"
+  ],
+  "typography": {
+    "headings": {
+      "family": "Outfit",
+      "weights": ["300", "400", "700", "900"],
+      "description": "Bold, elegant, and expressive. Use 'tracking-tighter' for massive H1/H2.",
+      "import_url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap"
+    },
+    "body": {
+      "family": "Manrope",
+      "weights": ["400", "500"],
+      "description": "Clean, highly legible, geometric sans for editorial feel.",
+      "import_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&display=swap"
+    }
+  },
+  "colors": {
+    "background": "#FDFDFD",
+    "foreground": "#0A0A0A",
+    "primary": "#0A0A0A",
+    "secondary": "#EAEAEA",
+    "accent": "#8E8A84",
+    "muted": "#FAFAFA",
+    "border": "#E5E5E5",
+    "description": "Monochrome, high-contrast palette. Black-on-white focus. Elegant grey accents for subtle depth. Do not use standard Vercel default colors."
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous spacing. 2-3x more whitespace than standard designs. Elements should breathe.",
+    "padding_scale": ["p-8", "p-12", "p-20", "p-32"],
+    "grid_system": "Mobile-first, asymmetrical alignment on desktop. Avoid perfect symmetry."
+  },
+  "motion_and_interactions": {
+    "preloader": "Full-screen white loader fading out to reveal hero content. Staggered typography entrance.",
+    "scrolling": "MUST use 'lenis' for smooth momentum scrolling to add premium feel.",
+    "hover_states": "Subtle image scaling (scale-105), crisp underline expansions for links, background color invert for CTAs.",
+    "libraries": ["framer-motion", "lucide-react", "lenis"]
+  },
+  "image_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwd2hpdGUlMjBhYnN0cmFjdCUyMHRleHR1cmUlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzgxNzY1Mjg4fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Minimalist white abstract texture for subtle background layering. Ensure low opacity (e.g., opacity-20) to not interfere with text.",
+      "category": "background"
+    },
+    "project_bb_v1": {
+      "url": "https://images.pexels.com/photos/10325707/pexels-photo-10325707.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Abstract orange neural network lines. Elegant visualization for Continuous Behavioral Authentication project.",
+      "category": "project_thumbnail"
+    },
+    "project_bb_v2": {
+      "url": "https://images.pexels.com/photos/17483873/pexels-photo-17483873.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Abstract 3D blocks visualization for Edge Biometrics project.",
+      "category": "project_thumbnail"
+    },
+    "project_sms_spam": {
+      "url": "https://images.unsplash.com/photo-1637625854255-d893202554f4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwd2hpdGUlMjBhYnN0cmFjdCUyMHRleHR1cmUlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzgxNzY1Mjg4fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract white vertical lines for SMS Spam Classifier project.",
+      "category": "project_thumbnail"
+    }
+  },
+  "sections": [
+    {
+      "name": "Loading Page",
+      "design_pattern": "Full-screen fixed absolute div with z-50. Minimalist text counter (0-100%) or 'Faraz Alam Saifi' fading in. Once loaded, slide up to reveal the website.",
+      "data_testid": "loading-screen"
+    },
+    {
+      "name": "Hero Section",
+      "design_pattern": "Massive typography. 'FARAZ ALAM SAIFI' taking up significant width. Subtitle: 'AI & Data Science Student / ML Engineer'. Asymmetrical layout. High contrast.",
+      "data_testid": "hero-section"
+    },
+    {
+      "name": "About",
+      "design_pattern": "Large typographic block (text-2xl to text-4xl). Highlight key terms ('Machine Learning', 'Data Science'). Left aligned. Generous p-20 or p-32 padding.",
+      "data_testid": "about-section"
+    },
+    {
+      "name": "Experience",
+      "design_pattern": "Minimalist clean timeline or list. 1px solid borders separating items. Roles: IBM Machine Learning Intern, Adore Enterprises, Avant Garde Treasurer.",
+      "data_testid": "experience-section"
+    },
+    {
+      "name": "Projects",
+      "design_pattern": "Large images inside borderless containers. Hover reveals title or moves image slightly. Focus on typography and whitespace.",
+      "data_testid": "projects-section"
+    },
+    {
+      "name": "Skills",
+      "design_pattern": "Option A: The Editorial Ribbon. A slow marquee using 'react-fast-marquee' with massive Outline/Serif/Sans text showing Python, SQL, JAX, FastAPI, etc. Separated by huge gaps.",
+      "data_testid": "skills-section"
+    },
+    {
+      "name": "Achievements",
+      "design_pattern": "Simple, elegant list or typographic callout. E.g., 'Snowfrost Hackathon: Top 33 of 400+ Teams'.",
+      "data_testid": "achievements-section"
+    },
+    {
+      "name": "Contact",
+      "design_pattern": "Massive footer text 'LET'S TALK' (text-[10vw]). Clean links for Email, Phone, LinkedIn. Dark section (bg-foreground text-background) to contrast with the rest of the light theme.",
+      "data_testid": "contact-section"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Install required dependencies: yarn add framer-motion lucide-react @studio-freight/react-lenis react-fast-marquee",
+    "Replace 'Inter' in Tailwind config/CSS with 'Outfit' for headings and 'Manrope' for body.",
+    "Do NOT use typical Shadcn Card components with heavy borders/shadows. Use raw divs with minimalist HTML/Tailwind styling for this editorial look.",
+    "Ensure the hero background overlay is extremely subtle if used. No heavy black blankets.",
+    "All interactive elements MUST have `data-testid` attributes (e.g., `data-testid=\"project-link\"`, `data-testid=\"contact-email-btn\"`).",
+    "Build the Loading Page component wrapped in Framer Motion to unmount cleanly after load.",
+    "Set up Lenis smooth scrolling at the root layout level.",
+    "Remember to stick to the monochrome, high-contrast 'Luxury/Editorial' archetype. Keep it minimal and brilliant."
+  ]
+}
+
